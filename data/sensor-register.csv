@@ -1,0 +1,4 @@
+
+equipment_id,manufacturer,model,measurement_parameters,serial_number,calibration_date,calibration_method,calibration_certificate,calibration_status,equipment_status,source
+SENSOR-001,Hanna Instruments,HI98194,"pH; electrical conductivity; dissolved oxygen; temperature",not yet recorded,not recorded,not recorded,not available,not documented,proposed reference equipment; ownership and deployment not confirmed,manufacturer documentation
+SENSOR-002,Hach,2100Q Portable Turbidimeter,turbidity,not yet recorded,not recorded,not recorded,not available,not documented,proposed reference equipment; ownership and deployment not confirmed,manufacturer documentation
